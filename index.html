@@ -3,372 +3,756 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Zingade Brothers is a trusted wedding photographer in Solapur offering candid wedding photography, cinematic wedding films, pre wedding shoots, maternity and baby photography. Book now.">
-  <meta property="og:title" content="Best Wedding Photographer in Solapur | Candid Photography & Cinematic Films | Zingade Brothers">
-  <meta property="og:description" content="Zingade Brothers is a trusted wedding photographer in Solapur offering candid wedding photography, cinematic wedding films, pre wedding shoots, maternity and baby photography.">
-  <meta property="og:url" content="https://zingadebrothers.in/">
-  <title>Zingade Brothers - Wedding Photography & Cinematography in Solapur</title>
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/design-1-minimalist.css">
+  <meta name="description" content="Zingade Brothers - Choose your perfect wedding photography website design">
+  <title>Zingade Brothers - Select Your Website Design</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f5f5;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background: white;
+      padding: 2rem 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: #333;
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      text-align: center;
+      color: #666;
+      font-size: 1.1rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 4rem 0;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      background: white;
+      color: #667eea;
+      padding: 12px 30px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      margin: 0 10px;
+    }
+
+    .hero-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Designs Grid */
+    .designs-section {
+      margin: 4rem 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 3rem;
+      color: #333;
+    }
+
+    .designs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 2rem;
+      margin-bottom: 4rem;
+    }
+
+    .design-card {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .design-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .design-preview {
+      width: 100%;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 1.2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .design-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .design-preview-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0,0,0,0.3);
+      color: white;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    }
+
+    .design-preview.preview1 {
+      background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+      color: #333;
+    }
+
+    .design-preview.preview1 .design-preview-overlay {
+      background: rgba(255,255,255,0.1);
+    }
+
+    .design-preview.preview2 {
+      background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+      color: #ff6b6b;
+    }
+
+    .design-preview.preview2 .design-preview-overlay {
+      background: rgba(0,0,0,0.3);
+    }
+
+    .design-preview.preview3 {
+      background: linear-gradient(135deg, #f5f1ed 0%, #e8e0d5 100%);
+      color: #2c2c2c;
+    }
+
+    .design-preview.preview3 .design-preview-overlay {
+      background: rgba(0,0,0,0.2);
+    }
+
+    .design-info {
+      padding: 2rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .design-name {
+      font-size: 1.75rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #333;
+    }
+
+    .design-preview.preview2 ~ .design-info .design-name {
+      color: #ff6b6b;
+    }
+
+    .design-preview.preview3 ~ .design-info .design-name {
+      color: #d4a574;
+    }
+
+    .design-desc {
+      color: #666;
+      margin-bottom: 1.5rem;
+      flex: 1;
+    }
+
+    .design-features {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+
+    .design-features li {
+      color: #888;
+      margin-bottom: 0.5rem;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .design-features li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #667eea;
+      font-weight: bold;
+    }
+
+    .design-buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .btn {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+      transition: all 0.3s ease;
+      display: inline-block;
+      font-size: 0.95rem;
+    }
+
+    .btn-primary {
+      background: #667eea;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #5568d3;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: #f5f5f5;
+      color: #333;
+      border: 1px solid #ddd;
+    }
+
+    .btn-secondary:hover {
+      background: #eee;
+      border-color: #bbb;
+    }
+
+    /* Stats Section */
+    .stats-section {
+      background: white;
+      padding: 3rem 0;
+      margin: 3rem 0;
+      border-top: 1px solid #eee;
+      border-bottom: 1px solid #eee;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+
+    .stat-box h3 {
+      font-size: 2.5rem;
+      color: #667eea;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-box p {
+      color: #666;
+      font-size: 1rem;
+    }
+
+    /* Features Section */
+    .features-section {
+      background: white;
+      padding: 3rem 0;
+      margin: 3rem 0;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .feature-box {
+      text-align: center;
+      padding: 2rem;
+      border-radius: 8px;
+      background: #f9f9f9;
+      transition: all 0.3s ease;
+    }
+
+    .feature-box:hover {
+      background: #f0f0f0;
+      transform: translateY(-3px);
+    }
+
+    .feature-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .feature-box h4 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: #333;
+    }
+
+    .feature-box p {
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    /* Comparison Table */
+    .comparison-section {
+      background: white;
+      padding: 3rem 0;
+      margin: 3rem 0;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 2rem;
+      border: 1px solid #ddd;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+
+    .comparison-table th {
+      background: #f5f5f5;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .comparison-table tr:hover {
+      background: #fafafa;
+    }
+
+    .comparison-table td:first-child {
+      font-weight: 500;
+      color: #333;
+      width: 25%;
+    }
+
+    .check {
+      color: #667eea;
+      font-weight: bold;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 3rem 0;
+      text-align: center;
+      border-radius: 8px;
+      margin: 3rem 0;
+    }
+
+    .cta-section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .cta-section p {
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+      opacity: 0.95;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: white;
+      color: #667eea;
+      padding: 14px 35px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      font-size: 1rem;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      padding: 2rem 0;
+      text-align: center;
+      border-top: 1px solid #555;
+    }
+
+    footer p {
+      margin-bottom: 0.5rem;
+      opacity: 0.9;
+    }
+
+    .footer-links {
+      margin-top: 1rem;
+    }
+
+    .footer-links a {
+      color: #667eea;
+      text-decoration: none;
+      margin: 0 15px;
+      transition: all 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 1.75rem;
+      }
+
+      .section-title {
+        font-size: 1.75rem;
+      }
+
+      .designs-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .design-buttons {
+        grid-template-columns: 1fr;
+      }
+
+      .comparison-table {
+        font-size: 0.9rem;
+      }
+
+      .comparison-table th,
+      .comparison-table td {
+        padding: 0.75rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <!-- Header -->
-  <header class="container flex-between">
-    <div class="logo">ZINGADE BROTHERS</div>
-    <nav>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+  <header>
+    <div class="container">
+      <h1>🎨 Zingade Brothers</h1>
+      <p>Choose Your Perfect Website Design</p>
+    </div>
   </header>
 
   <!-- Hero Section -->
-  <section class="hero" id="home" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('wp-content/uploads/2026/02/wedding-service.jpg') center/cover;">
-    <div class="container text-center">
-      <h1>Capture Every Moment</h1>
-      <p>Premium Wedding Photography & Cinematic Films</p>
-      <a href="contact.html" class="btn btn-primary" style="margin-top: 2rem;">Book Now</a>
+  <section class="hero">
+    <div class="container">
+      <h2>Your Wedding Photography Website Awaits</h2>
+      <p>Select from 3 stunning modern designs crafted specifically for your business</p>
+      <a href="#designs" class="hero-btn">View All Designs</a>
+      <a href="#comparison" class="hero-btn" style="background: rgba(255,255,255,0.2); border: 2px solid white; padding: 10px 28px;">Compare</a>
     </div>
   </section>
 
-  <!-- Services -->
-  <section id="services">
+  <!-- Designs Section -->
+  <section class="designs-section" id="designs">
     <div class="container">
-      <h2>Our Services</h2>
-      <div class="grid grid-3">
-        <div class="card">
-          <div class="card-image">
-            <img src="wp-content/uploads/2026/02/wedding-service.jpg" alt="Wedding Photography">
+      <h2 class="section-title">Our 3 Beautiful Designs</h2>
+
+      <div class="designs-grid">
+        <!-- Design 1: Minimalist -->
+        <div class="design-card">
+          <div class="design-preview preview1">
+            <img src="wp-content/uploads/2023/09/DSC_0057-a-scaled.jpg" alt="Modern Minimalist Preview">
+            <div class="design-preview-overlay">
+              <div style="text-align: center;">
+                <div style="font-size: 2rem; margin-bottom: 0.5rem;">✨</div>
+                <div>MODERN & MINIMALIST</div>
+              </div>
+            </div>
           </div>
-          <div class="card-content">
-            <h4 class="card-title">Wedding Photography</h4>
-            <p class="card-text">Candid and traditional photography capturing every precious moment of your special day.</p>
-            <a href="home/servises/wedding-photographer-solapur/index.html" class="btn btn-primary" style="display: block; text-align: center; margin-top: 1rem;">Learn More</a>
+          <div class="design-info">
+            <h3 class="design-name">Modern & Minimalist</h3>
+            <p class="design-desc">Clean, image-focused design with generous white space and elegant typography. Perfect for showcasing your photography with minimal visual clutter.</p>
+            <ul class="design-features">
+              <li>Minimal visual clutter</li>
+              <li>Image-centric layout</li>
+              <li>Elegant typography</li>
+              <li>Fast loading</li>
+              <li>Premium feel</li>
+            </ul>
+            <div class="design-buttons">
+              <a href="designs/minimalist/index.html" class="btn btn-primary">Preview</a>
+              <a href="designs/minimalist/contact.html" class="btn btn-secondary">Contact</a>
+            </div>
           </div>
         </div>
 
-        <div class="card">
-          <div class="card-image">
-            <img src="wp-content/uploads/2026/02/prewedding-service.jpg" alt="Pre-Wedding">
+        <!-- Design 2: Bold & Dark -->
+        <div class="design-card">
+          <div class="design-preview preview2">
+            <img src="wp-content/uploads/2023/09/DSC_0125-scaled.jpg" alt="Bold & Dark Preview">
+            <div class="design-preview-overlay">
+              <div style="text-align: center;">
+                <div style="font-size: 2rem; margin-bottom: 0.5rem;">⚡</div>
+                <div>BOLD & DARK</div>
+              </div>
+            </div>
           </div>
-          <div class="card-content">
-            <h4 class="card-title">Pre-Wedding Shoots</h4>
-            <p class="card-text">Romantic pre-wedding shoots that tell your love story with stunning locations.</p>
-            <a href="home/servises/pre-wedding-photographer-solapur/index.html" class="btn btn-primary" style="display: block; text-align: center; margin-top: 1rem;">Learn More</a>
+          <div class="design-info">
+            <h3 class="design-name" style="color: #ff6b6b;">Bold & Dark</h3>
+            <p class="design-desc">Dark backgrounds with vibrant red and yellow accents creating a dramatic, modern aesthetic. Perfect for making a bold statement about your brand.</p>
+            <ul class="design-features">
+              <li>Dark modern theme</li>
+              <li>Vibrant neon accents</li>
+              <li>Bold typography</li>
+              <li>High contrast</li>
+              <li>Contemporary feel</li>
+            </ul>
+            <div class="design-buttons">
+              <a href="designs/bold/index.html" class="btn btn-primary" style="background: #ff6b6b;">Preview</a>
+              <a href="designs/bold/contact.html" class="btn btn-secondary">Contact</a>
+            </div>
           </div>
         </div>
 
-        <div class="card">
-          <div class="card-image">
-            <img src="wp-content/uploads/2026/02/maternity-service.jpg" alt="Maternity">
+        <!-- Design 3: Luxe -->
+        <div class="design-card">
+          <div class="design-preview preview3">
+            <img src="wp-content/uploads/2023/09/DSC_0185-scaled.jpg" alt="Elegant Luxe Preview">
+            <div class="design-preview-overlay">
+              <div style="text-align: center;">
+                <div style="font-size: 2rem; margin-bottom: 0.5rem;">👑</div>
+                <div>ELEGANT & LUXE</div>
+              </div>
+            </div>
           </div>
-          <div class="card-content">
-            <h4 class="card-title">Maternity Photography</h4>
-            <p class="card-text">Beautiful maternity portraits celebrating the joy of expecting a new addition.</p>
-            <a href="home/servises/maternity-photographers-solapur/index.html" class="btn btn-primary" style="display: block; text-align: center; margin-top: 1rem;">Learn More</a>
+          <div class="design-info">
+            <h3 class="design-name" style="color: #d4a574;">Elegant & Luxe</h3>
+            <p class="design-desc">Sophisticated premium design with serif fonts and gold accents. Perfect for positioning your brand as luxury and high-end wedding photography.</p>
+            <ul class="design-features">
+              <li>Premium sophisticated design</li>
+              <li>Serif typography</li>
+              <li>Gold accents</li>
+              <li>Timeless elegance</li>
+              <li>High-end positioning</li>
+            </ul>
+            <div class="design-buttons">
+              <a href="designs/luxe/index.html" class="btn btn-primary" style="background: #d4a574;">Preview</a>
+              <a href="designs/luxe/contact.html" class="btn btn-secondary">Contact</a>
+            </div>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Featured Portfolios -->
-  <section class="light-bg" id="portfolio">
-    <div class="container">
-      <h2>Featured Portfolios</h2>
-      <div class="gallery">
-        <div class="gallery-item">
-          <a href="akshay-rasika/index.html" style="display: block; width: 100%; height: 100%;">
-            <img src="wp-content/uploads/2023/09/DSC_0057-a-scaled.jpg" alt="Akshay & Rasika">
-          </a>
-        </div>
-        <div class="gallery-item">
-          <a href="chetan-dhanashree/index.html" style="display: block; width: 100%; height: 100%;">
-            <img src="wp-content/uploads/2023/09/DSC_0125-scaled.jpg" alt="Chetan & Dhanashree">
-          </a>
-        </div>
-        <div class="gallery-item">
-          <a href="elvin-selvina/index.html" style="display: block; width: 100%; height: 100%;">
-            <img src="wp-content/uploads/2023/09/DSC_0185-scaled.jpg" alt="Elvin & Selvina">
-          </a>
-        </div>
-        <div class="gallery-item">
-          <a href="rishikesh-shubhangi/index.html" style="display: block; width: 100%; height: 100%;">
-            <img src="wp-content/uploads/2023/09/DSC_0235-scaled.jpg" alt="Rishikesh & Shubhangi">
-          </a>
-        </div>
-      </div>
-      <div style="text-align: center; margin-top: 3rem;">
-        <a href="blogs/index.html" class="btn btn-secondary">View All Portfolios</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Why Choose Us -->
-  <section id="why-us">
-    <div class="container">
-      <h2>Why Choose Zingade Brothers</h2>
-      <div class="grid grid-4" style="margin-top: 3rem;">
-        <div style="text-align: center;">
-          <div style="font-size: 3rem; margin-bottom: 1rem;">📸</div>
-          <h4 style="margin-bottom: 0.5rem;">Professional Quality</h4>
-          <p style="color: #999; font-size: 0.95rem;">State-of-the-art equipment and professional editing</p>
-        </div>
-        <div style="text-align: center;">
-          <div style="font-size: 3rem; margin-bottom: 1rem;">🎬</div>
-          <h4 style="margin-bottom: 0.5rem;">Cinematic Films</h4>
-          <p style="color: #999; font-size: 0.95rem;">Beautiful wedding films to relive your moments</p>
-        </div>
-        <div style="text-align: center;">
-          <div style="font-size: 3rem; margin-bottom: 1rem;">⚡</div>
-          <h4 style="margin-bottom: 0.5rem;">Quick Turnaround</h4>
-          <p style="color: #999; font-size: 0.95rem;">Fast editing and delivery of your photos and videos</p>
-        </div>
-        <div style="text-align: center;">
-          <div style="font-size: 3rem; margin-bottom: 1rem;">💎</div>
-          <h4 style="margin-bottom: 0.5rem;">Premium Experience</h4>
-          <p style="color: #999; font-size: 0.95rem;">Personalized service and attention to detail</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Stats -->
-  <section class="light-bg">
+  <!-- Stats Section -->
+  <section class="stats-section">
     <div class="container">
-      <div class="grid grid-4">
-        <div style="text-align: center;">
-          <div style="font-size: 2.5rem; font-weight: 700; color: #333; margin-bottom: 0.5rem;">500+</div>
-          <p style="color: #999;">Weddings Captured</p>
+      <h2 class="section-title">Why Choose Zingade Brothers</h2>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <h3>500+</h3>
+          <p>Weddings Captured</p>
         </div>
-        <div style="text-align: center;">
-          <div style="font-size: 2.5rem; font-weight: 700; color: #333; margin-bottom: 0.5rem;">8+</div>
-          <p style="color: #999;">Years Experience</p>
+        <div class="stat-box">
+          <h3>8+</h3>
+          <p>Years of Experience</p>
         </div>
-        <div style="text-align: center;">
-          <div style="font-size: 2.5rem; font-weight: 700; color: #333; margin-bottom: 0.5rem;">100%</div>
-          <p style="color: #999;">Client Satisfaction</p>
+        <div class="stat-box">
+          <h3>100%</h3>
+          <p>Client Satisfaction</p>
         </div>
-        <div style="text-align: center;">
-          <div style="font-size: 2.5rem; font-weight: 700; color: #333; margin-bottom: 0.5rem;">2+</div>
-          <p style="color: #999;">Expert Photographers</p>
+        <div class="stat-box">
+          <h3>2+</h3>
+          <p>Expert Photographers</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Blog Preview -->
-  <section>
+  <!-- Features Section -->
+  <section class="features-section">
     <div class="container">
-      <h2 style="text-align: center; margin-bottom: 3rem;">Latest From Our Blog</h2>
-      <div class="grid grid-3">
-        <div class="card">
-          <div class="card-image">
-            <img src="wp-content/uploads/2023/09/DSC_0133-scaled.jpg" alt="Wedding Tips">
-          </div>
-          <div class="card-content">
-            <h4 class="card-title">10 Wedding Photography Tips</h4>
-            <p class="card-text">Learn essential photography tips to capture your wedding day perfectly.</p>
-            <p style="color: #999; font-size: 0.85rem; margin-top: 1rem;">5 min read • Dec 9, 2024</p>
-          </div>
+      <h2 class="section-title">What All Designs Include</h2>
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="feature-icon">🎨</div>
+          <h4>3 Modern Designs</h4>
+          <p>Choose from minimalist, bold, or luxe design systems</p>
         </div>
-
-        <div class="card">
-          <div class="card-image">
-            <img src="wp-content/uploads/2023/09/DSC_0125-scaled.jpg" alt="Pre-Wedding Guide">
-          </div>
-          <div class="card-content">
-            <h4 class="card-title">Pre-Wedding Shoot Guide</h4>
-            <p class="card-text">Everything you need to know to prepare for your pre-wedding session.</p>
-            <p style="color: #999; font-size: 0.85rem; margin-top: 1rem;">7 min read • Dec 2, 2024</p>
-          </div>
+        <div class="feature-box">
+          <div class="feature-icon">📱</div>
+          <h4>Mobile Responsive</h4>
+          <p>Perfect on all devices - desktop, tablet, mobile</p>
         </div>
-
-        <div class="card">
-          <div class="card-image">
-            <img src="wp-content/uploads/2023/09/DSC_0089-scaled.jpg" alt="Couple Poses">
-          </div>
-          <div class="card-content">
-            <h4 class="card-title">Natural Couple Poses</h4>
-            <p class="card-text">Discover the best poses for romantic and authentic couple photographs.</p>
-            <p style="color: #999; font-size: 0.85rem; margin-top: 1rem;">6 min read • Nov 28, 2024</p>
-          </div>
+        <div class="feature-box">
+          <div class="feature-icon">⚡</div>
+          <h4>Fast Loading</h4>
+          <p>Optimized static HTML/CSS for speed</p>
         </div>
-      </div>
-      <div style="text-align: center; margin-top: 2rem;">
-        <a href="blogs/index.html" class="btn btn-secondary">Read All Articles</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section class="light-bg">
-    <div class="container">
-      <h2 style="text-align: center; margin-bottom: 3rem;">What Our Clients Say</h2>
-      <div class="grid grid-2">
-        <div style="background: white; padding: 2rem; border-radius: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-          <div style="margin-bottom: 1rem; color: #ffc107;">⭐⭐⭐⭐⭐</div>
-          <p style="margin-bottom: 1rem; font-style: italic;">"Zingade Brothers captured our wedding day beautifully. The attention to detail and professionalism was exceptional. We couldn't have asked for better photographers!"</p>
-          <p style="font-weight: 600; color: #333;">Akshay & Rasika</p>
+        <div class="feature-box">
+          <div class="feature-icon">🔗</div>
+          <h4>No Redirects</h4>
+          <p>Same URL structure - all old links continue working</p>
         </div>
-
-        <div style="background: white; padding: 2rem; border-radius: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-          <div style="margin-bottom: 1rem; color: #ffc107;">⭐⭐⭐⭐⭐</div>
-          <p style="margin-bottom: 1rem; font-style: italic;">"The pre-wedding shoot was absolutely magical. They made us feel comfortable and captured genuine moments. We love every single photo!"</p>
-          <p style="font-weight: 600; color: #333;">Chetan & Dhanashree</p>
+        <div class="feature-box">
+          <div class="feature-icon">🖼️</div>
+          <h4>436 Images</h4>
+          <p>All your existing wedding photos included</p>
         </div>
-
-        <div style="background: white; padding: 2rem; border-radius: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-          <div style="margin-bottom: 1rem; color: #ffc107;">⭐⭐⭐⭐⭐</div>
-          <p style="margin-bottom: 1rem; font-style: italic;">"Professional, creative, and incredibly talented. The cinematic wedding film is a masterpiece. Highly recommended!"</p>
-          <p style="font-weight: 600; color: #333;">Elvin & Selvina</p>
-        </div>
-
-        <div style="background: white; padding: 2rem; border-radius: 2px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-          <div style="margin-bottom: 1rem; color: #ffc107;">⭐⭐⭐⭐⭐</div>
-          <p style="margin-bottom: 1rem; font-style: italic;">"From consultation to delivery, everything was smooth and professional. Best investment for our wedding memories!"</p>
-          <p style="font-weight: 600; color: #333;">Rishikesh & Shubhangi</p>
+        <div class="feature-box">
+          <div class="feature-icon">🚀</div>
+          <h4>Ready for Vercel</h4>
+          <p>Deploy instantly to Vercel for worldwide access</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Package Overview -->
-  <section>
+  <!-- Comparison Table -->
+  <section class="comparison-section" id="comparison">
     <div class="container">
-      <h2 style="text-align: center; margin-bottom: 3rem;">Our Packages</h2>
-      <div class="grid grid-3">
-        <div style="border: 1px solid #eee; padding: 2rem; border-radius: 2px; text-align: center;">
-          <h4 style="margin-bottom: 0.5rem;">Essential</h4>
-          <div style="font-size: 2rem; color: #333; font-weight: 700; margin: 1rem 0;">₹25,000</div>
-          <p style="color: #999; margin-bottom: 1.5rem;">Perfect for small ceremonies</p>
-          <ul style="list-style: none; color: #666; margin-bottom: 1.5rem; text-align: left;">
-            <li style="padding: 0.5rem 0;">✓ 4 hours coverage</li>
-            <li style="padding: 0.5rem 0;">✓ 500+ edited photos</li>
-            <li style="padding: 0.5rem 0;">✓ Digital album</li>
-            <li style="padding: 0.5rem 0;">✓ One photographer</li>
-          </ul>
-          <a href="contact.html" class="btn btn-secondary" style="width: 100%;">Inquire</a>
-        </div>
-
-        <div style="border: 2px solid #333; padding: 2rem; border-radius: 2px; text-align: center; background: #fafafa;">
-          <span style="background: #333; color: white; padding: 0.3rem 1rem; border-radius: 2px; font-size: 0.75rem;">POPULAR</span>
-          <h4 style="margin: 1rem 0 0.5rem;">Premium</h4>
-          <div style="font-size: 2rem; color: #333; font-weight: 700; margin: 1rem 0;">₹45,000</div>
-          <p style="color: #999; margin-bottom: 1.5rem;">Most popular choice</p>
-          <ul style="list-style: none; color: #666; margin-bottom: 1.5rem; text-align: left;">
-            <li style="padding: 0.5rem 0;">✓ 10 hours coverage</li>
-            <li style="padding: 0.5rem 0;">✓ 1500+ edited photos</li>
-            <li style="padding: 0.5rem 0;">✓ Wedding video highlights</li>
-            <li style="padding: 0.5rem 0;">✓ Two photographers</li>
-          </ul>
-          <a href="contact.html" class="btn btn-primary" style="width: 100%;">Book Now</a>
-        </div>
-
-        <div style="border: 1px solid #eee; padding: 2rem; border-radius: 2px; text-align: center;">
-          <h4 style="margin-bottom: 0.5rem;">Luxury</h4>
-          <div style="font-size: 2rem; color: #333; font-weight: 700; margin: 1rem 0;">₹75,000+</div>
-          <p style="color: #999; margin-bottom: 1.5rem;">Complete experience</p>
-          <ul style="list-style: none; color: #666; margin-bottom: 1.5rem; text-align: left;">
-            <li style="padding: 0.5rem 0;">✓ Full-day coverage</li>
-            <li style="padding: 0.5rem 0;">✓ Unlimited photos</li>
-            <li style="padding: 0.5rem 0;">✓ Cinematic wedding film</li>
-            <li style="padding: 0.5rem 0;">✓ Team of photographers</li>
-          </ul>
-          <a href="contact.html" class="btn btn-secondary" style="width: 100%;">Inquire</a>
-        </div>
-      </div>
+      <h2 class="section-title">Design Comparison</h2>
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th style="text-align: center;">Minimalist</th>
+            <th style="text-align: center;">Bold & Dark</th>
+            <th style="text-align: center;">Luxe</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Color Scheme</td>
+            <td style="text-align: center;">White & Gray</td>
+            <td style="text-align: center;">Dark & Neon</td>
+            <td style="text-align: center;">Cream & Gold</td>
+          </tr>
+          <tr>
+            <td>Typography</td>
+            <td style="text-align: center;">Modern Sans</td>
+            <td style="text-align: center;">Bold Uppercase</td>
+            <td style="text-align: center;">Elegant Serif</td>
+          </tr>
+          <tr>
+            <td>Primary Accent</td>
+            <td style="text-align: center;">Subtle Gray</td>
+            <td style="text-align: center;">Vibrant Red</td>
+            <td style="text-align: center;">Gold</td>
+          </tr>
+          <tr>
+            <td>Best For</td>
+            <td style="text-align: center;">Photography</td>
+            <td style="text-align: center;">Modern Brand</td>
+            <td style="text-align: center;">Luxury Positioning</td>
+          </tr>
+          <tr>
+            <td>Load Speed</td>
+            <td style="text-align: center;"><span class="check">⚡⚡⚡</span></td>
+            <td style="text-align: center;"><span class="check">⚡⚡⚡</span></td>
+            <td style="text-align: center;"><span class="check">⚡⚡⚡</span></td>
+          </tr>
+          <tr>
+            <td>Mobile Friendly</td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>SEO Optimized</td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Contact Form</td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Package Info</td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+          </tr>
+          <tr>
+            <td>Blog Section</td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+            <td style="text-align: center;"><span class="check">✓</span></td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <!-- Call to Action -->
-  <section class="light-bg" style="text-align: center;">
+  <!-- CTA Section -->
+  <section class="cta-section">
     <div class="container">
-      <h2>Let's Create Something Beautiful Together</h2>
-      <p style="margin-bottom: 2rem; font-size: 1.1rem; max-width: 600px; margin-left: auto; margin-right: auto;">Your wedding day is once in a lifetime. Let us capture it with the artistry and professionalism it deserves.</p>
-      <div style="margin-top: 2rem;">
-        <a href="contact.html" class="btn btn-primary" style="margin-right: 1rem;">Get in Touch</a>
-        <a href="blogs/index.html" class="btn btn-secondary">Learn More</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Section -->
-  <section>
-    <div class="container">
-      <h2 style="text-align: center; margin-bottom: 3rem;">Frequently Asked Questions</h2>
-      <div style="max-width: 800px; margin: 0 auto;">
-        <div style="margin-bottom: 2rem; border-bottom: 1px solid #eee; padding-bottom: 1.5rem;">
-          <h4 style="color: #333; margin-bottom: 0.5rem;">Do you offer pre-wedding shoots?</h4>
-          <p style="color: #666;">Yes! Pre-wedding shoots are one of our specialties. We offer beautiful outdoor and indoor sessions at stunning locations.</p>
-        </div>
-
-        <div style="margin-bottom: 2rem; border-bottom: 1px solid #eee; padding-bottom: 1.5rem;">
-          <h4 style="color: #333; margin-bottom: 0.5rem;">How long does it take to get the photos?</h4>
-          <p style="color: #666;">Typically, we deliver your edited photos within 2-3 weeks of the event. Rush editing is available for an additional fee.</p>
-        </div>
-
-        <div style="margin-bottom: 2rem; border-bottom: 1px solid #eee; padding-bottom: 1.5rem;">
-          <h4 style="color: #333; margin-bottom: 0.5rem;">Do you provide videography services?</h4>
-          <p style="color: #666;">Yes! We offer cinematic wedding videography as an add-on to our photography packages.</p>
-        </div>
-
-        <div style="margin-bottom: 2rem; padding-bottom: 1.5rem;">
-          <h4 style="color: #333; margin-bottom: 0.5rem;">What if the weather is bad on the wedding day?</h4>
-          <p style="color: #666;">We're prepared for any weather condition. Our team is trained to handle challenging lighting and weather situations creatively.</p>
-        </div>
-
-        <div style="text-align: center; margin-top: 2rem;">
-          <p style="color: #999; margin-bottom: 1rem;">Have more questions?</p>
-          <a href="contact.html" class="btn btn-primary">Contact Us</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="light-bg" style="text-align: center;">
-    <div class="container">
-      <h2>Ready to Capture Your Story?</h2>
-      <p style="margin-bottom: 2rem; font-size: 1.1rem;">Get in touch with us to book your photography session</p>
-      <a href="contact.html" class="btn btn-primary">Contact Us</a>
+      <h2>Ready to Launch Your Website?</h2>
+      <p>Choose one of the 3 designs above and start your free preview today</p>
+      <a href="#designs" class="cta-btn">View Designs</a>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="container" style="text-align: center; padding: 3rem 0; border-top: 1px solid #eee;">
-    <div class="grid grid-3" style="margin-bottom: 2rem;">
-      <div>
-        <h5 style="margin-bottom: 0.5rem;">Quick Links</h5>
-        <ul style="list-style: none;">
-          <li><a href="index.html" style="color: #333;">Home</a></li>
-          <li><a href="about-us/index.html" style="color: #333;">About</a></li>
-          <li><a href="blogs/index.html" style="color: #333;">Blog</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5 style="margin-bottom: 0.5rem;">Services</h5>
-        <ul style="list-style: none;">
-          <li><a href="home/servises/wedding-photographer-solapur/index.html" style="color: #333;">Wedding</a></li>
-          <li><a href="home/servises/pre-wedding-photographer-solapur/index.html" style="color: #333;">Pre-Wedding</a></li>
-          <li><a href="home/servises/maternity-photographers-solapur/index.html" style="color: #333;">Maternity</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5 style="margin-bottom: 0.5rem;">Connect</h5>
-        <ul style="list-style: none;">
-          <li><a href="contact.html" style="color: #333;">Contact</a></li>
-          <li><a href="https://instagram.com/zingadebrothers" style="color: #333;">Instagram</a></li>
-          <li><a href="https://facebook.com/zingadebrothers" style="color: #333;">Facebook</a></li>
-        </ul>
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Zingade Brothers. All rights reserved.</p>
+      <p>Wedding Photography & Cinematography | Solapur, Maharashtra</p>
+      <div class="footer-links">
+        <a href="designs/minimalist/contact.html">Contact</a>
+        <a href="about-us/index.html">About</a>
+        <a href="blogs/index.html">Blog</a>
       </div>
     </div>
-    <p style="border-top: 1px solid #eee; padding-top: 2rem; color: #999;">&copy; 2024 Zingade Brothers. All rights reserved.</p>
-    <p style="color: #999; font-size: 0.9rem;">Wedding Photography & Cinematography | Solapur, Maharashtra</p>
   </footer>
 
   <script>
