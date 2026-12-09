@@ -438,6 +438,141 @@
       font-size: 0.9rem;
     }
 
+    /* Design Selector */
+    .design-selector {
+      background: #f5f5f5;
+      padding: 6rem 0;
+    }
+
+    .design-selector h2 {
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 1rem;
+      font-weight: 800;
+    }
+
+    .design-selector-subtitle {
+      text-align: center;
+      color: #666;
+      font-size: 1.1rem;
+      margin-bottom: 4rem;
+    }
+
+    .design-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .design-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .design-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+    }
+
+    .design-card-image {
+      width: 100%;
+      aspect-ratio: 16/10;
+      background: linear-gradient(135deg, #f0f0f0, #e5e5e5);
+      overflow: hidden;
+    }
+
+    .design-card-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+
+    .design-card:hover .design-card-image img {
+      transform: scale(1.05);
+    }
+
+    .design-card-content {
+      padding: 2rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .design-card-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: #000;
+    }
+
+    .design-card-desc {
+      color: #666;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .design-card-features {
+      list-style: none;
+      margin-bottom: 2rem;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    .design-card-features li {
+      margin-bottom: 0.5rem;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .design-card-features li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .design-card-buttons {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .design-card-buttons .btn {
+      flex: 1;
+      text-align: center;
+      padding: 0.8rem 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .btn-view {
+      background: #000;
+      color: white;
+      border: 2px solid #000;
+    }
+
+    .btn-view:hover {
+      background: transparent;
+      color: #000;
+    }
+
+    .btn-contact {
+      background: transparent;
+      color: #000;
+      border: 2px solid #000;
+    }
+
+    .btn-contact:hover {
+      background: #000;
+      color: white;
+    }
+
     @media (max-width: 768px) {
       .hero h1 {
         font-size: 3rem;
@@ -454,6 +589,10 @@
 
       .hero p {
         font-size: 1rem;
+      }
+
+      .design-cards {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -599,6 +738,76 @@
       <h2>Ready to Capture Your Story?</h2>
       <p>Let's create beautiful memories together</p>
       <a href="contact.html" class="btn btn-primary">Book a Consultation</a>
+    </div>
+  </section>
+
+  <!-- Design Selector -->
+  <section class="design-selector">
+    <div class="container">
+      <h2>Choose Your Website Design</h2>
+      <p class="design-selector-subtitle">View our portfolio in three distinct aesthetic styles</p>
+
+      <div class="design-cards">
+        <!-- Minimalist Design -->
+        <div class="design-card">
+          <div class="design-card-image">
+            <img src="wp-content/uploads/2023/09/DSC_0137-scaled.jpg" alt="Minimalist Design">
+          </div>
+          <div class="design-card-content">
+            <h3 class="design-card-title">Minimalist</h3>
+            <p class="design-card-desc">Elegant, clean aesthetic with refined typography and sophisticated simplicity.</p>
+            <ul class="design-card-features">
+              <li>Serif typography</li>
+              <li>Gallery-focused layout</li>
+              <li>Refined and timeless</li>
+            </ul>
+            <div class="design-card-buttons">
+              <a href="designs/minimalist/index.html" class="btn btn-view">View Design</a>
+              <a href="contact.html" class="btn btn-contact">Contact</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bold Design -->
+        <div class="design-card">
+          <div class="design-card-image">
+            <img src="wp-content/uploads/2023/09/DSC_0133-scaled.jpg" alt="Bold Design">
+          </div>
+          <div class="design-card-content">
+            <h3 class="design-card-title">Bold & Modern</h3>
+            <p class="design-card-desc">Dark dramatic aesthetic with vibrant accents and contemporary typography.</p>
+            <ul class="design-card-features">
+              <li>Dark backgrounds</li>
+              <li>Vibrant accents</li>
+              <li>Modern & bold</li>
+            </ul>
+            <div class="design-card-buttons">
+              <a href="designs/bold/index.html" class="btn btn-view">View Design</a>
+              <a href="contact.html" class="btn btn-contact">Contact</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Luxe Design -->
+        <div class="design-card">
+          <div class="design-card-image">
+            <img src="wp-content/uploads/2023/09/DSC_0125a-scaled.jpg" alt="Luxe Design">
+          </div>
+          <div class="design-card-content">
+            <h3 class="design-card-title">Luxe Premium</h3>
+            <p class="design-card-desc">Sophisticated elegance with gold accents and premium cream backgrounds.</p>
+            <ul class="design-card-features">
+              <li>Gold accents</li>
+              <li>Premium styling</li>
+              <li>Sophisticated</li>
+            </ul>
+            <div class="design-card-buttons">
+              <a href="designs/luxe/index.html" class="btn btn-view">View Design</a>
+              <a href="contact.html" class="btn btn-contact">Contact</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
